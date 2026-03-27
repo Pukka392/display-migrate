@@ -1,0 +1,16 @@
+# Python / Environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# PyInstaller & Build Artifacts
+build/
+dist/
+*.spec
+# We ignore the .exe itself so we don't track binary changes in Git
+*.exe
+
+# VS Code specific
+.vscode/
